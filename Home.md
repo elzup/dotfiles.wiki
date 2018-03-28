@@ -18,7 +18,7 @@ brew bundle
 xargs npm install --global < ./npm-global-list
 
 # dotfiles link
-curl -sL https://raw.githubusercontent.com/elzup/dotfiles/master/bootstrap.sh | sh
+curl -sL https://raw.githubusercontent.com/elzup/dotfiles/master/scripts/install_mac.sh | sh
 
 # ghq
 go get github.com/motemen/ghq
