@@ -8,25 +8,29 @@
 
 # Setup on macOS
 
-### Brewfile
+Complex script
 
 ```sh
+# brew
 curl -sL https://raw.githubusercontent.com/elzup/Brewfile/master/install.sh | sh
-```
+cd ~/Brewfile
+brew bundle
+xargs npm install --global < ./npm-global-list
 
-### dotfiles
+# dotfiles link
+curl -sL https://raw.githubusercontent.com/elzup/dotfiles/master/bootstrap.sh | sh
 
-```sh
-cd
-git clone git@github.com:elzup/dotfiles.git
-./dotfiles/scripts/install_mac.sh
-```
-
-### ghq
-
-```sh
+# ghq
 go get github.com/motemen/ghq
+
+# zsh plugins
+ghq get https://github.com/zsh-users/zsh-completions
+ghq get https://github.com/zsh-users/zsh-autosuggestions
+ghq get https://github.com/zsh-users/zsh-syntax-highlighting
+
 ```
+
+
 
 ### .ssh
 
@@ -37,7 +41,6 @@ go get github.com/motemen/ghq
 cp ~/Dropbox/.ssh.zip ~/
 unzip ~/.ssh.zip         # need 1Pass
 ```
-
 
 
 
