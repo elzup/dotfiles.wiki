@@ -12,6 +12,8 @@ Complex script
 
 ```sh
 # brew
+echo "export PATH=/usr/local:$PATH" >> .bash_profile
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 curl -sL https://raw.githubusercontent.com/elzup/Brewfile/master/install.sh | sh
 cd ~/Brewfile
 brew bundle
