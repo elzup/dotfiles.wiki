@@ -41,8 +41,7 @@ hiro ALL=(ALL) NOPASSWD: ALL
 chsh -s /bin/zsh
 ```
 
-# アカウントログイン
-1pass で
+# System Preference > Internet Accounts
 
 # ghq
 go get github.com/motemen/ghq
