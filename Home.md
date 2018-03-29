@@ -8,12 +8,18 @@
 
 # Setup on macOS
 
+## XCode を入れる
+## HomeBrew
+
+```
+echo "export PATH=/usr/local:$PATH" >> .bash_profile
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
 Complex script
 
 ```sh
-# brew
-echo "export PATH=/usr/local:$PATH" >> .bash_profile
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+# Brewfile, dotfiles
 curl -sL https://raw.githubusercontent.com/elzup/Brewfile/master/install.sh | sh
 cd ~/Brewfile
 brew bundle
@@ -21,6 +27,19 @@ xargs npm install --global < ./npm-global-list
 
 # dotfiles link
 curl -sL https://raw.githubusercontent.com/elzup/dotfiles/master/scripts/install_mac.sh | sh
+
+# sudors
+
+```
+$ sudo visudo
+hiro ALL=(ALL) NOPASSWD: ALL
+```
+
+# chsh
+
+```
+chsh -s /bin/zsh
+```
 
 # ghq
 go get github.com/motemen/ghq
