@@ -52,7 +52,7 @@ chsh -s /bin/zsh
 # Alfred
 
 1. activate with license 
-2. Advanced > Syncing (Dropbox/Alfred\ 3)
+2. Advanced > Syncing > Set preference folder... (Dropbox/Alfred)
 
 # ghq
 go get github.com/motemen/ghq
