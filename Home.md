@@ -22,7 +22,7 @@ Complex script
 # Brewfile, dotfiles
 curl -sL https://raw.githubusercontent.com/elzup/Brewfile/master/install.sh | sh
 cd ~/Brewfile
-brew bundle
+brew update && brew upgrade && brew bundle
 xargs npm install --global < ./npm-global-list
 
 # dotfiles link
@@ -41,7 +41,18 @@ hiro ALL=(ALL) NOPASSWD: ALL
 chsh -s /bin/zsh
 ```
 
-# System Preference > Internet Accounts
+# System Preference > Internet Accounts (with 1Pass)
+# System Preference > Keyboard
+
+# Better Touch Tool
+
+1. import license file
+2. import profile (from DropBox)
+
+# Alfred
+
+1. activate with license 
+2. Advanced > Syncing (Dropbox/Alfred\ 3)
 
 # ghq
 go get github.com/motemen/ghq
