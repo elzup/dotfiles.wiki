@@ -52,7 +52,12 @@ chsh -s /bin/zsh
 # Alfred
 
 1. activate with license 
-2. Advanced > Syncing > Set preference folder... (Dropbox/Alfred)
+2. Advanced > Syncing > Set preference folder... (Dropbox/Configuration/Alfred)
+
+# iTerm
+
+General > Preferences > Loadpreferences from a custom folder or URL (DropBox/Configuration/iTerm2)
+
 
 # ghq
 go get github.com/motemen/ghq
