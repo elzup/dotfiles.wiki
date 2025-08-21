@@ -104,3 +104,10 @@ apm install sync-settings
 GITHUB_TOKEN={1pass} GIST_ID={1pass} atom
 Sync Setting: Restore
 ```
+
+
+```
+defaults write -g InitialKeyRepeat -int 15
+defaults write -g KeyRepeat -int 2
+```
+
